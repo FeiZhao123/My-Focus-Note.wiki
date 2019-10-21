@@ -4,4 +4,4 @@ Rainbow Task Note is an app that mange on your task. It can help you make a good
 
 # Any Problem?
 
-if you find some bugs or have advice,please contact us:1815515123@qq.com
+if you find some bugs or have advice,please contact us:mcs27t@163.com
