@@ -1,7 +1,7 @@
-# What's the My Focus Note app?
+# What's the Dot Pet Record?
 
-My Focus Note is an app that mange on your task. It can help you make a good plan and correct the habit of forgetfulness.Use it for scheduling and tracking your task, or you can set an clock to ramaind you accomplish your goals.
+Dot Pet Record is an application for pets owner to record their pets’ growth.You can use it record your pets’ height, weight, and other info.Also you can take photos for your pets in their cute moment, and take notes on this application.When they grow up, these photos, diaries will be very interesting.
 
 # Any Problem?
 
-if you find some bugs or have advice,please contact us:RaeIanmFrEe@yahoo.com
+if you find some bugs or have advice,please contact us:lang63720564@126.com
